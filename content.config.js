@@ -54,7 +54,7 @@ const content = {
       artist: ""
     },
     {
-      src: "/audio/song-2.mp3",
+      src: "/audio/35pt96QC.mp3",
       title: "الأغنية التانية",
       artist: ""
     }
