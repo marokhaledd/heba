@@ -76,7 +76,7 @@ const content = {
   ],
 
   // توقيع في آخر الموقع
-  signature: ""
+  signature: "محمود"
 };
 
 export default content;
