@@ -11,8 +11,8 @@ export async function POST(request) {
     response.cookies.set("gift_unlocked", "true", {
       httpOnly: true,
       sameSite: "lax",
-      path: "/",
-      maxAge: 60 * 60 * 24 * 365 // سنة كاملة، عشان تفتح تاني من غير باسورد
+      path: "/"
+      // مفيش maxAge هنا عمدًا: الكوكي بتتمسح لما المتصفح يتقفل، فالباسورد هيتطلب تاني كل مرة
     });
     return response;
   }
