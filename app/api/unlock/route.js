@@ -8,7 +8,7 @@ export async function POST(request) {
 
   if (submitted === correct) {
     const response = NextResponse.json({ success: true });
-    response.cookies.set("gift_unlocked", "true", {
+    response.cookies.set("gift_unlocked_v2", "true", {
       httpOnly: true,
       sameSite: "lax",
       path: "/"
