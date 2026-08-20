@@ -36,7 +36,6 @@ const content = {
     { src: "/images/photo-6.jpg", caption: "دي اول خروجة لينا" },
      { src: "/images/photo-4.jpg", caption: "" },
     { src: "/images/photo-5.jpg", caption: "" },
-    { src: "/images/photo-6.jpg", caption: "دي اول خروجة لينا" },
     { src: "/images/photo-7.jpg", caption: "" },
      { src: "/images/photo-3.jpg", caption: "" },
     
