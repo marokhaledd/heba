@@ -31,12 +31,15 @@ const content = {
   // عشان تضيف صورة جديدة: حط الملف جوه public/images/ وضيف سطر بنفس الشكل ده
   // src: اسم/مسار الصورة جوه public/images  |  caption: التعليق تحتها (اختياري - سيبه "" لو مفيش)
   photos: [
-     { src: "/images/photo-3.jpg", caption: "" },
-   { src: "/images/photo-4.jpg", caption: "" },
-    { src: "/images/photo-2.jpg", caption: "" },
+
+       { src: "/images/photo-2.jpg", caption: "" },
+    { src: "/images/photo-6.jpg", caption: "دي اول خروجة لينا" },
+     { src: "/images/photo-4.jpg", caption: "" },
     { src: "/images/photo-5.jpg", caption: "" },
     { src: "/images/photo-6.jpg", caption: "دي اول خروجة لينا" },
-    { src: "/images/photo-7.jpg", caption: "" }
+    { src: "/images/photo-7.jpg", caption: "" },
+     { src: "/images/photo-3.jpg", caption: "" },
+    
   ],
 
   // الفيديوهات - سيب المصفوفة فاضية [] لو مش عايز القسم يظهر
