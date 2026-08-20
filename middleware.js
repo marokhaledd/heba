@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-const UNLOCK_COOKIE = "gift_unlocked";
+const UNLOCK_COOKIE = "gift_unlocked_v2";
 
 export function middleware(request) {
   const { pathname } = request.nextUrl;
