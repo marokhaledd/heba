@@ -49,7 +49,7 @@ const content = {
   // ⬇️ حط ملف كل أغنية جوه public/audio وغيّر src / title / artist بمعلوماتها
   songs: [
     {
-      src: "/audio/song-1.mp3",
+      src: "/audio/Albumaty.Com_fdl_shakr_ahli_rsmh (1).mp3",
       title: "الأغنية الأولى",
       artist: ""
     },
